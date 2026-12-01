@@ -3,7 +3,7 @@
 </div>
 <div align="center">
 
-  ### こんにちは! I'm Knight ♡
+  ### こんにちは! I'm Knight
 </div>
 
 ## Tech Stack
